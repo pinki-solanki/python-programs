@@ -141,8 +141,7 @@ def withdraw(amount):
 
 withdraw(100000)   
 
-print("Welcome to python")
-print("I am learning Github")
-
+print("Welocome to python")
+print("I am learning github")
           
 
