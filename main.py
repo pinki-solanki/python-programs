@@ -142,4 +142,3 @@ def withdraw(amount):
 withdraw(100000)   
 
 print("hello world")
-print("hello python")
